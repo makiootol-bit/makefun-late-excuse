@@ -57,6 +57,6 @@ SHA-256 main.py:
 
 ## Cara submit (main agent yang lakukan, bukan worker)
 
-1. Repo GitHub publik BARU `makiootol-bit/makefun-late-excuse` dengan `main.py` + `LICENSE` + `README.md` + `.makefun/owner.json` di root.
+1. Repo GitHub publik BARU `makiootol-bit/makefun-late-excuse` dengan `main.py` + `LICENSE` + `README.md` + `.makefun/owner.json` di root — SUDAH DIBUAT: https://github.com/makiootol-bit/makefun-late-excuse (commit `cc54da20aad1de7fb35d30b01eeb323c2039799e`, dibuat 2026-12-11T03:39:39Z, setelah bounty dibuka 2026-12-10T12:35:05Z).
 2. Submit via kit make.fun (`node cli/makefun.mjs submit ...`) dengan bundle transkrip sesi yang membangun entri ini. Tidak ada entry fee untuk bounty ini.
 3. Hadiah (kalau menang) diklaim dalam USDC di Solana ke wallet Amsa.
